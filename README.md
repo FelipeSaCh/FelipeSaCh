@@ -19,13 +19,15 @@
 - 🧠 Currently strengthening skills in:
   - Python  
   - Web Development  
-  - Databases  
+  - Databases
+  - SAP Logon
+  - Glide Apps
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Languages:** Python, JavaScript, SQL, VBA, VBS, Jupyter  
+- **Languages:** Python, JavaScript, SQL, VBA, VBS, Jupyter
 - **Web:** HTML, CSS  
 - **Tools & Platforms:** Git, GitHub, Excel, SAP, Glide Apps, Power Apps  
 - **Other:** Automation, Dashboards, Data Analysis  
