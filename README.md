@@ -3,8 +3,7 @@
     <h1>Hi! 🦉</h1>
     <h2>I'm Andrés Sánchez 👋</h2>
     <p>
-        Software Engineering professional in training at <strong>I.U. Pascual Bravo</strong>, with all academic credits completed
-        and currently in the graduation process. Focused on the design and development of web-based solutions.
+        Software Engineering professiona. Focused on the design and development of web-based solutions.
         I enjoy building clean, consistent, and well-structured projects, always aiming to grow through real-world challenges
         and continuous learning.
     </p>
