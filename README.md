@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **Software Engineering — Academic credits completed (Graduation in progress)**  
+- 🎓 **Software Engineering**  
 - 💡 Strong interest in automation, data-driven solutions, and application development  
 - 🧠 Currently strengthening skills in:
   - Python  
